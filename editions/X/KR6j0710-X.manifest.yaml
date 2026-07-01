@@ -1,0 +1,166 @@
+canonical_identifier: bkk:krp/KR6j0710/X/v1
+canonical_location: https://kanripo.org/bkk/KR6j0710/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經略疏
+  identifiers:
+    krp: KR6j0710
+    cbeta: X15n0302
+    cbeta_old_id: X15n0302
+    authorityid: CA0001977
+    json_key: X0302
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X15/X15n0302.xml
+    old_id: X15n0302
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0710_000-X.yaml, hash: 'sha256:3006f5674000bb52f5aa708f203077a2b0a17ebdbcbf23955985b3d72c970564'}
+  - {seq: 1, filename: KR6j0710_001-X.yaml, hash: 'sha256:96a3d78122edc1e20f5b04a9916d33883464853c00927335f6654a718c54d6e9'}
+  - {seq: 2, filename: KR6j0710_002-X.yaml, hash: 'sha256:b2f44d93bfc1048da853769d599a2fa58cc151ab472ce27315d143ccd411c126'}
+  - {seq: 3, filename: KR6j0710_003-X.yaml, hash: 'sha256:cfd7746766c40125f7d683eb5bd99142f7a168b96e7a78284fd0f9fec4ee60cc'}
+  - {seq: 4, filename: KR6j0710_004-X.yaml, hash: 'sha256:2cc7bd7d27bd59439dc27731f9ec3e1a117d74eaa5c218e6154c88cbdc2d1943'}
+  - {seq: 5, filename: KR6j0710_005-X.yaml, hash: 'sha256:bdf13b692b29429f5957c56b9fcf94908f0506510b2fe243a401e1284cf46f03'}
+  - {seq: 6, filename: KR6j0710_006-X.yaml, hash: 'sha256:cf1a857800efeee3f7573eaa5f6056265d9b886bed1a5341b28c49821327a771'}
+  - {seq: 7, filename: KR6j0710_007-X.yaml, hash: 'sha256:78de08e1a8ad5ba9e8cc49180cadc24ddded8d7ed782e276dbd7d284785d59d3'}
+  - {seq: 8, filename: KR6j0710_008-X.yaml, hash: 'sha256:87e6a9359825f17c2583dbb22a82844da71ed707178f1249453673fd13116fd5'}
+  - {seq: 9, filename: KR6j0710_009-X.yaml, hash: 'sha256:104bc54327ba91f1d2d7e390a21d4b42106df6d0060ef5592d4a70c73b334958'}
+  - {seq: 10, filename: KR6j0710_010-X.yaml, hash: 'sha256:0dc3334ef9bcb05a9775fbfefe8e55c46cdb87f7d09a35d5392a1f404ca277fb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0710_000-X.markers.yaml, hash: 'sha256:43e051c1145dced972401008c38d7a57139e00ce3d92d755b5dc064be8f7cc62'}
+  - {seq: 1, role: markers, filename: assets/KR6j0710_001-X.markers.yaml, hash: 'sha256:e27678ed65335020d813580f5df6eb781caffe7ea6941ae5f5c06cdba56a8e3f'}
+  - {seq: 2, role: markers, filename: assets/KR6j0710_002-X.markers.yaml, hash: 'sha256:be39640a2e2f6aa5e2b62af2b77a454e98d2551f67e171aa814478bb587768b9'}
+  - {seq: 3, role: markers, filename: assets/KR6j0710_003-X.markers.yaml, hash: 'sha256:09c1beb1aba7a43be2c31f90248cb1c1913c417f02177233e85fedbe0c75d7a5'}
+  - {seq: 4, role: markers, filename: assets/KR6j0710_004-X.markers.yaml, hash: 'sha256:5632b2155666c2798fd313737383a0473f9590e3123d00c04464eaec142bb7f2'}
+  - {seq: 5, role: markers, filename: assets/KR6j0710_005-X.markers.yaml, hash: 'sha256:731e31f2afc02f4443ce684ee988c81fe7fcd6c9f6e14072ea567d75ca72d550'}
+  - {seq: 6, role: markers, filename: assets/KR6j0710_006-X.markers.yaml, hash: 'sha256:7162a5388abe0ec78267eb9c373e1fd06edaf42a5ee916e1eb8759d33519565f'}
+  - {seq: 7, role: markers, filename: assets/KR6j0710_007-X.markers.yaml, hash: 'sha256:c4ce83a61d9cba08b62a332935b012e8b44b3380e43e4e7be62f21dd95f1fb92'}
+  - {seq: 8, role: markers, filename: assets/KR6j0710_008-X.markers.yaml, hash: 'sha256:baf3aa599d2a3d1c946d9cd7e7be98281034f4b0a32e8bbc5b7f19c950775eb9'}
+  - {seq: 9, role: markers, filename: assets/KR6j0710_009-X.markers.yaml, hash: 'sha256:0d01edd7611f7cc3920843c3ac8c11ebae73632fadddfb4b39326921d4c608e1'}
+  - {seq: 10, role: markers, filename: assets/KR6j0710_010-X.markers.yaml, hash: 'sha256:a3f643f0171284f04257bb4d2e2b5b1bae5ff7268561fc0686a80b4558a6c430'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0710_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 302-A 楞嚴略疏緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0710_X_000-mulu-2
+    span:
+    - front
+    - 345
+    - 345
+  label: 楞嚴經略疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0710_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 3837
+  label: 楞嚴經略疏卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0710_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 6423
+  label: 楞嚴經略疏卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0710_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 5242
+  label: 楞嚴經略疏卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0710_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 9095
+  label: 楞嚴經略疏卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0710_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 5448
+  label: 楞嚴經略疏卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0710_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 5034
+  label: 楞嚴經略疏卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0710_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 3410
+  label: 楞嚴經略疏卷之七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0710_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 12133
+  label: 楞嚴經略疏卷之八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0710_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 6747
+  label: 楞嚴經略疏卷之九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0710_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 5144
+  label: 楞嚴經略疏卷之十
+  type: juan
+  level: 1
+hash: sha256:0a880e137adf466a27df6be8008fe0f26f1bf4fc8d30aa86ce34fa2cfd0f1904
