@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0710_000.yaml, hash: 'sha256:c2e2168f24a35e99affd8916be9135ebb710d906b4e6809c09e55fef4c371e05'}
+  - {seq: 0, filename: KR6j0710_000.yaml, hash: 'sha256:d18a1dff4ea8186fcae6a1adfb7f87d364ca3675bcf0c6bdd2808b3f7432bf76'}
   - {seq: 1, filename: KR6j0710_001.yaml, hash: 'sha256:597835fe659989285678570ce5d7c42e5b461703c1d1553c761596a7f5d36386'}
   - {seq: 2, filename: KR6j0710_002.yaml, hash: 'sha256:a12ee5ee2148d0c1d38642ef4fe1749f796c1a329d0daf34cb8e851ff76372d8'}
   - {seq: 3, filename: KR6j0710_003.yaml, hash: 'sha256:e5b087e45af8871e8101cb601eb73f6000661b9cfed3fc77a4ea0d3091df6c55'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6j0710_009.yaml, hash: 'sha256:daecbc0e332cc8fe1b9f8842c911b0879bcff27545030ea76caf1e928cc41c54'}
   - {seq: 10, filename: KR6j0710_010.yaml, hash: 'sha256:6144591ffd009a174b5ed61e50cab74a16a24b65a88cab3907c31d02a5454836'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0710_000.markers.yaml, hash: 'sha256:d2c2d8bb465fa25cbe2020a308328b623bcfc9964d5158f18acc939e63250e5e'}
+  - {seq: 0, role: markers, filename: assets/KR6j0710_000.markers.yaml, hash: 'sha256:0c496cb331f674d67e932457feeb4be5e671e74fce93dda1738bdfd28be87bcf'}
   - {seq: 1, role: markers, filename: assets/KR6j0710_001.markers.yaml, hash: 'sha256:011042f0b6e017fa2d074007a7c06eb57245e5958eeafc0414e7a8db3243fd58'}
   - {seq: 2, role: markers, filename: assets/KR6j0710_002.markers.yaml, hash: 'sha256:7b00b6d209ac907715a42bdf93d6937646c1d34c7b67440802233a25c69f0548'}
   - {seq: 3, role: markers, filename: assets/KR6j0710_003.markers.yaml, hash: 'sha256:b53c087571bca9bbf0ab03854206dfc6a31fa97e61e67153048c23aeea7361ae'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0710_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 302-A 楞嚴略疏緣起
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0710_X_000-mulu-2
     span:
-    - front
+    - body
     - 345
     - 345
   label: 楞嚴經略疏
@@ -165,7 +165,7 @@ table_of_contents:
   label: 楞嚴經略疏卷之十
   type: juan
   level: 1
-hash: sha256:3cecb67d1ddb52342f0c279fed93b2c6ff9715b46a5599fcc05c28867d82f02c
+hash: sha256:0ff69fe68e9d52332961c28c6cabb5cbea347972d82957f37b3c8d568f7e30de
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
